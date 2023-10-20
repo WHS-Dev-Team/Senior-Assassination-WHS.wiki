@@ -3,11 +3,11 @@ Welcome to the Senior Assassination Game Wiki!
 This wiki serves as a comprehensive guide to the Senior Assassination Game project. Here, you'll find detailed information about the game, its rules, gameplay mechanics, and more.
 
 ## Table of Contents
-[Introduction]()<br>
-[Game Overview]()<br>
+[Introduction](#Introduction)<br>
+[Game Overview](#Game Overview)<br>
+[FAQs](#FAQs)<br>
+[Acknowledgments](#Acknowledgments)<br>
 
-[FAQs]()<br>
-[Acknowledgments]()<br>
 ## Introduction
 Welcome to the Senior Assassination Game, an exciting project that brings together students for an engaging and competitive experience. This wiki aims to provide you with all the necessary information to get started.
 
