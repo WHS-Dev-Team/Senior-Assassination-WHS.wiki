@@ -4,14 +4,14 @@ This wiki serves as a comprehensive guide to the Senior Assassination Game proje
 
 ## Table of Contents
 [Introduction](#Introduction)<br>
-[Game Overview](#Game Overview)<br>
+[Overview](#Overview)<br>
 [FAQs](#FAQs)<br>
 [Acknowledgments](#Acknowledgments)<br>
 
 ## Introduction
 Welcome to the Senior Assassination Game, an exciting project that brings together students for an engaging and competitive experience. This wiki aims to provide you with all the necessary information to get started.
 
-## Game Overview
+## Overview
 [Provide a brief overview of the game. Include details about the objective, players, teams (if any), and any unique features that make this game special.]
 
 ## Rules and Guidelines
